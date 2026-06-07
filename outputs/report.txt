@@ -1,0 +1,24 @@
+===== PLAGIARISM REPORT =====
+
+Plagiarism Percentage: 78.26%
+
+Matched Words:
+
+algorithms
+and
+are
+computer
+concepts
+data
+find
+important
+in
+inside
+matching
+patterns
+science
+string
+structures
+text
+to
+used

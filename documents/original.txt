@@ -1,0 +1,5 @@
+Data Structures and Algorithms are important concepts in computer science.
+
+String matching algorithms are used to find patterns inside text.
+
+KMP and Rabin Karp are popular pattern matching algorithms.
